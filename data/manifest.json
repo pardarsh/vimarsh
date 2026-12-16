@@ -402,12 +402,12 @@
     },
     {
       "bill_id": "ls-2026-158",
-      "status": "processed",
+      "status": "pending",
       "version_hash": "b4c1fa9f30d401a3d41cc46d65246ecebd043a4b7770d046538d9056605ee1da",
-      "source_url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1581222026100519AM.pdf?source=legislation",
-      "last_updated": "2026-12-04T03:36:08+00:00",
+      "source_url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/CAB12162026113116AM.pdf?source=legislation",
+      "last_updated": "2026-12-16T13:45:38+00:00",
       "attempts": 1,
-      "last_error": null,
+      "last_error": "gemini: gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "output_path": "content/bills/2026/ls-2026-158.md",
       "bill": {
         "bill_id": "ls-2026-158",
@@ -420,19 +420,19 @@
         "bill_type": "Government",
         "category": "Constitutional Amendment Bill",
         "ministry": "Law And Justice",
-        "document_url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1581222026100519AM.pdf?source=legislation",
-        "document_stage": "passed_ls",
+        "document_url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/CAB12162026113116AM.pdf?source=legislation",
+        "document_stage": "passed_both_houses",
         "listing_url": "https://sansad.in/ls/legislation/bills"
       }
     },
     {
       "bill_id": "ls-2026-159",
-      "status": "processed",
+      "status": "pending",
       "version_hash": "3d2554d8430223d8b12f568aa857d083977fbfaddb9b3801ae54d99f5a8aa7d3",
-      "source_url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1591222026100549AM.pdf?source=legislation",
-      "last_updated": "2026-12-04T03:31:05+00:00",
-      "attempts": 2,
-      "last_error": null,
+      "source_url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/Delimitation12162026113133AM.pdf?source=legislation",
+      "last_updated": "2026-12-16T13:44:37+00:00",
+      "attempts": 1,
+      "last_error": "gemini: gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "output_path": "content/bills/2026/ls-2026-159.md",
       "bill": {
         "bill_id": "ls-2026-159",
@@ -445,18 +445,18 @@
         "bill_type": "Government",
         "category": "Financial Bill",
         "ministry": "Law And Justice",
-        "document_url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1591222026100549AM.pdf?source=legislation",
-        "document_stage": "passed_ls",
+        "document_url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/Delimitation12162026113133AM.pdf?source=legislation",
+        "document_stage": "passed_both_houses",
         "listing_url": "https://sansad.in/ls/legislation/bills"
       }
     },
     {
       "bill_id": "ls-2026-160",
       "status": "processed",
-      "version_hash": "716d6772e5e01001eb6216fce0c8f08434fb48cc6df8f92482088e19d0a95fd4",
-      "source_url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1601222026100613AM.pdf?source=legislation",
-      "last_updated": "2026-12-04T03:28:06+00:00",
-      "attempts": 2,
+      "version_hash": "b40c756cd275f2a9f5d9813639725b1de3996e3312e816705fd99d5065edbc1f",
+      "source_url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/UTs12162026113145AM.pdf?source=legislation",
+      "last_updated": "2026-12-16T13:43:41+00:00",
+      "attempts": 1,
       "last_error": null,
       "output_path": "content/bills/2026/ls-2026-160.md",
       "bill": {
@@ -470,8 +470,8 @@
         "bill_type": "Government",
         "category": "Ordinary Bill",
         "ministry": "Home Affairs",
-        "document_url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1601222026100613AM.pdf?source=legislation",
-        "document_stage": "passed_ls",
+        "document_url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/UTs12162026113145AM.pdf?source=legislation",
+        "document_stage": "passed_both_houses",
         "listing_url": "https://sansad.in/ls/legislation/bills"
       }
     },
