@@ -551,6 +551,31 @@
       }
     },
     {
+      "bill_id": "ls-2026-170",
+      "status": "pending",
+      "version_hash": null,
+      "source_url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS INTRO1222202692418PM.pdf?source=legislation",
+      "last_updated": "2026-12-23T09:04:42+00:00",
+      "attempts": 1,
+      "last_error": "gemini: gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "output_path": null,
+      "bill": {
+        "bill_id": "ls-2026-170",
+        "title": "THE APPROPRIATION (NO. 4) BILL, 2026",
+        "house": "Lok Sabha",
+        "number": "170",
+        "year": 2026,
+        "introduced_date": "2026-12-22",
+        "status": "Passed",
+        "bill_type": "Government",
+        "category": "Money Bill",
+        "ministry": "Finance",
+        "document_url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS INTRO1222202692418PM.pdf?source=legislation",
+        "document_stage": "introduced",
+        "listing_url": "https://sansad.in/ls/legislation/bills"
+      }
+    },
+    {
       "bill_id": "ls-2026-3",
       "status": "processed",
       "version_hash": "7efdeac58920a52f3e687314b9bec4cf85af7fda73dcdea446ef06b471ba6e98",
@@ -1252,13 +1277,13 @@
     },
     {
       "bill_id": "rs-2026-c",
-      "status": "pending",
-      "version_hash": null,
+      "status": "processed",
+      "version_hash": "19a5505699706e824bb41ff4c0bf38ec8950a2550659c5197bc4736c222768d6",
       "source_url": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/ee1221202630408PM.pdf?source=legislation",
-      "last_updated": "2026-12-22T09:24:25+00:00",
-      "attempts": 1,
-      "last_error": "gemini: gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "output_path": null,
+      "last_updated": "2026-12-23T09:08:26+00:00",
+      "attempts": 2,
+      "last_error": null,
+      "output_path": "content/bills/2026/rs-2026-c.md",
       "bill": {
         "bill_id": "rs-2026-c",
         "title": "The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026",
